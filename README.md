@@ -1,4 +1,4 @@
-# ComfyUI Model Finder — Temporary Colab
+# ComfyUI Model Finder and Run
 
 Run **ComfyUI** in Google Colab with beginner-friendly model search and downloads.
 
